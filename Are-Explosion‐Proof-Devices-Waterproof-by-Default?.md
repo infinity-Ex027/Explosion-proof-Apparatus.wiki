@@ -23,7 +23,7 @@ Defined by IP ratings (Ingress Protection) such as IP67, IP68, or IP69.
 
 Example: IP68 means the device can withstand dust and immersion in water (usually up to 1.5m for 30 minutes).
 
-## ### 👉 Important point: 
+Important point: 
 A device can be explosion-proof without being waterproof. Similarly, a waterproof phone might not be explosion-proof.
 
 ## Are Most Explosion-Proof Devices Waterproof?
@@ -45,14 +45,15 @@ Examples of Explosion-Proof Devices with Waterproof Ratings
 Many models come with IP68 rating, making them dustproof and resistant to water immersion.
 
 Useful for offshore oil rigs, marine environments, and chemical plants.
-file:///C:/Users/Microsoft/Downloads/EX-027%20(1).webp
+<img width="776" height="811" alt="image" src="https://github.com/user-attachments/assets/cd33cf25-f343-49d0-b430-225d239442ec" />
+
 
 ### Explosion-Proof Tablets
 
 Rugged tablets for hazardous zones often feature IP65–IP69 protection.
 
 Some can withstand high-pressure water jets, rain, and spills.
-file:///C:/Users/Microsoft/Downloads/close-up-side-view-construction-engineer-using-tablet.webp
+
 
 ### Explosion-Proof Lighting & Cameras
 
@@ -98,7 +99,7 @@ Explosion-proof devices are not automatically waterproof by default, but most mo
 
 Where to Buy Reliable Waterproof & Explosion-Proof Devices
 
-If you are looking for certified ATEX and IECEx explosion-proof devices that also come with waterproof protection (IP67–IP69), trusted suppliers like [Infinity-Ex](https://infinity-ex.com/)
+If you are looking for certified ATEX and IECEx explosion-proof devices that also come with waterproof protection (IP67–IP69), trusted suppliers like 
  provide a wide range of smartphones, tablets, and communication equipment for hazardous industries.
 
 ### With Infinity-Ex, you get:
